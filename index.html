@@ -90,16 +90,16 @@
                 <h2 class="section-title" id="news-heading">News</h2>
                 <ul class="news-list">
                     <li class="news-item">
+                        <time class="news-date" datetime="2026-10">2026.10</time>
+                        <p class="news-text"><a href="#expa-title">Learning to Act Beyond Language: Expanded Action Spaces for Sequential Decision-Making with LLM</a> is published in <strong>Findings of EMNLP 2026</strong>.</p>
+                    </li>
+                    <li class="news-item">
                         <time class="news-date" datetime="2026-09">2026.09</time>
                         <p class="news-text">Released our preprint <a href="#dyad-title">Dyad: Extending Large Language Models with Native Typed Decision-Making</a> on arXiv.</p>
                     </li>
                     <li class="news-item">
                         <time class="news-date" datetime="2026-06">2026.06</time>
                         <p class="news-text"><a href="#scope-title">SCOPE: Evolving Symbolic World for Planning in Open-Ended Environments</a> is accepted to <strong>ICML 2026</strong>.</p>
-                    </li>
-                    <li class="news-item">
-                        <time class="news-date" datetime="2025-10">2025.10</time>
-                        <p class="news-text"><a href="#expa-title">Expanding the Action Space of LLMs to Reason Beyond Language</a> is accepted to <strong>NeurIPS 2025 Math-AI</strong>.</p>
                     </li>
                     <li class="news-item">
                         <time class="news-date" datetime="2025-09">2025.09</time>
@@ -124,7 +124,7 @@
                             </div>
                             <h3 id="dyad-title"><a href="https://arxiv.org/abs/2609.36116" target="_blank" rel="noopener">Dyad: Extending Large Language Models with Native Typed Decision-Making</a></h3>
                             <p class="publication-authors"><strong>Yundaichuan Zhan</strong>, Weishi Wang, Wenbiao Liu, Daniel Dahlmeier, Chengwei Qin, Juncheng Li, Fredrik D. Johansson, Zhongqi Yue</p>
-                            <p class="publication-summary">Separates deliberative text reasoning from structured environment action selection via an environment-conditioned action encoder, enabling native typed decision-making without rigid text-parsing interfaces.</p>
+                            <p class="publication-summary">Factorizes typed decision-making into pretrained language model interaction state and an environment-conditioned parallel action encoder, supporting both joint reinforcement learning and frozen-backbone modular adaptation over dynamic action spaces.</p>
                             <div class="publication-links">
                                 <a href="https://arxiv.org/pdf/2609.36116" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
                                 <a href="https://arxiv.org/abs/2609.36116" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a>
@@ -145,7 +145,7 @@
                             </div>
                             <h3 id="scope-title"><a href="https://arxiv.org/abs/2606.22488" target="_blank" rel="noopener">SCOPE: Evolving Symbolic World for Planning in Open-Ended Environments</a></h3>
                             <p class="publication-authors"><strong>Yundaichuan Zhan</strong></p>
-                            <p class="publication-summary">A closed-loop neuro-symbolic planning framework combining symbolic validation, real execution feedback, and self-adaptive symbolic memory; improves average open-ended embodied task success rate by <strong>11.3%</strong> over baselines.</p>
+                            <p class="publication-summary">A closed-loop neuro-symbolic planning framework pairing a symbolic execution simulator (logical validation with grounded execution feedback) and self-adaptive symbolic memory with credit-assignment write-gating to evolve incomplete symbolic worlds online.</p>
                             <div class="publication-links">
                                 <a href="https://arxiv.org/pdf/2606.22488" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
                                 <a href="https://arxiv.org/abs/2606.22488" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a>
@@ -159,13 +159,13 @@
                         </a>
                         <div class="publication-copy">
                             <div class="publication-badges">
-                                <span class="venue-badge">NeurIPS 2025 Math-AI</span>
+                                <span class="venue-badge">EMNLP 2026 Findings</span>
                             </div>
-                            <h3 id="expa-title"><a href="https://expa-rl.github.io/" target="_blank" rel="noopener">Expanding the Action Space of LLMs to Reason Beyond Language</a></h3>
-                            <p class="publication-authors">Zhongqi Yue, Weishi Wang*, <strong>Yundaichuan Zhan</strong>, Juncheng Li, Daniel Dahlmeier, Fredrik D. Johansson</p>
-                            <p class="publication-summary">Decouples language reasoning from environment interaction by expanding a large language model's action space beyond vocabulary tokens, improving feedback sensitivity and contingent planning in multi-turn interactive tasks.</p>
+                            <h3 id="expa-title"><a href="https://aclanthology.org/2026.findings-emnlp.2275/" target="_blank" rel="noopener">Learning to Act Beyond Language: Expanded Action Spaces for Sequential Decision-Making with LLM</a></h3>
+                            <p class="publication-authors">Zhongqi Yue*, Weishi Wang*, <strong>Yundaichuan Zhan</strong>, Juncheng Li, Daniel Dahlmeier, Fredrik D. Johansson</p>
+                            <p class="publication-summary">Extends the policy head beyond vocabulary tokens with linguistically initialized routing and environment-specific actions, trained via counterfactual policy optimization to learn reusable interaction policies without supervised tool demonstrations.</p>
                             <div class="publication-links">
-                                <a href="https://arxiv.org/pdf/2510.07581" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+                                <a href="https://aclanthology.org/2026.findings-emnlp.2275.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
                                 <a href="https://expa-rl.github.io/" target="_blank" rel="noopener">Project Page <span aria-hidden="true">↗</span></a>
                             </div>
                         </div>
